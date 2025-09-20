@@ -1,0 +1,84 @@
+/* 기본 스타일 */
+body, html {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    font-family: 'Noto Sans KR', sans-serif;
+    overflow: hidden; /* 스크롤바 방지 */
+}
+
+/* 프로모션 컨테이너 */
+.promotion-container {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* 배경 이미지 */
+.background-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('e001.png'); /* 이미지 파일명으로 변경하세요 */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* 텍스트 오버레이 */
+.overlay-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: #ffffff; /* 흰색 글자 */
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5); /* 검은색 그림자 */
+    z-index: 10; /* 배경보다 앞에 위치 */
+}
+
+.overlay-text h2 {
+    font-size: 2vw;
+    font-weight: 400;
+    margin: 0 0 10px 0;
+}
+
+.overlay-text h1 {
+    font-size: 4vw;
+    font-weight: 700;
+    margin: 0;
+}
+
+/* 예약 버튼 */
+.reservation-button {
+    position: absolute;
+    right: 5%;
+    bottom: 5%;
+    padding: 1.5vw 3vw;
+    background-color: #ffffff;
+    color: #000000;
+    text-decoration: none;
+    font-size: 2vw;
+    font-weight: bold;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    z-index: 10;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.reservation-button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+@media (max-width: 768px) {
+    .overlay-text h2 { font-size: 4vw; }
+    .overlay-text h1 { font-size: 7vw; }
+    .reservation-button { font-size: 4vw; }
+}
